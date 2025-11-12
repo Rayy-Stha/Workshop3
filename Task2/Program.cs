@@ -1,36 +1,23 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 
-namespace Workshop
+namespace Task_2
 {
-    class Operators
+    internal class Program
     {
-        public void Add(int a, int b)
+        static void Main(string[] args)
         {
-            Console.WriteLine($"Sum: {a + b}");
-        }
+            // Create an object of NullOperations class
+            NullOperations nullOp = new NullOperations();
 
-        public void Subtract(int a, int b)
-        {
-            Console.WriteLine($"Difference: {a - b}");
-        }
+            // Call PerformNullChecks method
+            nullOp.PerformNullChecks();
 
-        public void Multiply(int a, int b)
-        {
-            Console.WriteLine($"Product: {a * b}");
-        }
-
-        public void Divide(int a, int b)
-        {
-            if (b != 0)
-                Console.WriteLine($"Division: {(double)a / b}");
-            else
-                Console.WriteLine("Cannot divide by zero.");
-        }
-
-        public void OddEvenFinder(int number)
-        {
-            string result = (number % 2 == 0) ? "Even Number" : "Odd Number";
-            Console.WriteLine(result);
+            // Keep console open
+            Console.ReadLine();
         }
     }
 }
